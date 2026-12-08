@@ -1,0 +1,37 @@
+{
+  "id": "acis-importer",
+  "name": "ACIS Importer",
+  "version": "0.1.0",
+  "description": "Opens ACIS files (.sat text, .sab binary) as exact solids: planes, cylinders, cones, spheres, tori and spline surfaces, scaled to millimetres, as one Import feature that later features build on.",
+  "min_host_version": "0.54.0",
+  "updates": {
+    "github": "DraftCraft-DEV/acis-import-plugin"
+  },
+  "capabilities": [
+    "formats@0.2"
+  ],
+  "runtime": {
+    "module": "acis-importer.wasm",
+    "commands": [],
+    "entries": [
+      {
+        "name": "open",
+        "kind": "importer",
+        "label": "ACIS files",
+        "extensions": [
+          "sat",
+          "sab"
+        ],
+        "input_schema": {
+          "type": "object",
+          "properties": {}
+        }
+      }
+    ],
+    "limits": {
+      "fuel": 50000000000,
+      "memory_mib": 128,
+      "deadline_ms": 120000
+    }
+  }
+}

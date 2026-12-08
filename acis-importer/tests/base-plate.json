@@ -1,0 +1,17 @@
+{
+  "entry": "open",
+  "file": "base-plate.sat",
+  "expect": {
+    "reply": {
+      "bodies": 1,
+      "loss_report": {
+        "summary": "1 solid(s) from an ACIS text file"
+      }
+    },
+    "model": {
+      "total": {
+        "volume_mm3": 1169589.3831132508
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "entry": "open",
+  "file": "plate-and-pipe.sab",
+  "expect": {
+    "reply": {
+      "bodies": 2,
+      "loss_report": {
+        "summary": "2 solid(s) from an ACIS binary file"
+      }
+    },
+    "model": {
+      "total": {
+        "volume_mm3": 1515164.575008128
+      }
+    }
+  }
+}
