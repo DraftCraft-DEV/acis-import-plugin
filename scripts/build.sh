@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Copyright (c) 2026 DraftCraft Engineering Ventures {D.E.V.} and contributors.
+# Copyright (c) 2026 Design Engineering Ventures {D.E.V.} and contributors.
 # SPDX-License-Identifier: MIT OR Apache-2.0
 # Builds the plugin's component and its installable package, target/acis-importer.zip, with the
 # NOTICE and licences the linked Apache-2.0 crates ask a distribution to carry.

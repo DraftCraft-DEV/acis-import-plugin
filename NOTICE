@@ -1,5 +1,5 @@
 ACIS Importer
-Copyright (c) 2026 DraftCraft Engineering Ventures {D.E.V.} and contributors.
+Copyright (c) 2026 Design Engineering Ventures {D.E.V.} and contributors.
 Licensed under the MIT License or the Apache License 2.0, at your option (LICENSE-MIT, LICENSE-APACHE).
 
 
@@ -7,7 +7,7 @@ This repository and the plugin package contain or link third-party material:
 
 shared/acis/
   The ACIS translator, ported from DraftCraft's ACIS translator (DraftCraft-DEV/DraftCraft,
-  crates/solid/src/acis) by DraftCraft Engineering Ventures {D.E.V.} and contributors, as kept in
+  crates/solid/src/acis) by Design Engineering Ventures {D.E.V.} and contributors, as kept in
   SteelCraft (crates/cadmpeg/src/acis). Licensed under the MIT License or the Apache License 2.0.
 
 cadmpeg-asm and cadmpeg-core 0.6.12 (https://github.com/cadmpeg/cadmpeg)
